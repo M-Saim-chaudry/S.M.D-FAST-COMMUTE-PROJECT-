@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">S.M.D Assignment 001_23F-3005</string>
+    <string name="recent_drivers">Recent Drivers</string>
+    <string name="dashboard">Dashboard</string>
+    <string name="active_ride_sargodha_fast">Active Ride: Sargodha - FAST</string>
+    <string name="find_ride">Find Ride</string>
+    <string name="emergency">Emergency</string>
+</resources>
